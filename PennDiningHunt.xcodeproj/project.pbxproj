@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F2C0F8532EB945D500863A0F /* PennDiningHuntApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C0F8512EB945D500863A0F /* PennDiningHuntApp.swift */; };
+		F2C0F8542EB945D500863A0F /* MapHomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C0F8502EB945D500863A0F /* MapHomeScreen.swift */; };
+		F2C0F8552EB945D500863A0F /* DiningHallScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C0F84B2EB945D500863A0F /* DiningHallScreen.swift */; };
+		F2C0F8562EB945D500863A0F /* DiningHall.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C0F84A2EB945D500863A0F /* DiningHall.swift */; };
+		F2C0F8572EB945D500863A0F /* DiningHallViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C0F84C2EB945D500863A0F /* DiningHallViewModel.swift */; };
+		F2C0F8582EB945D500863A0F /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C0F84D2EB945D500863A0F /* HomeScreen.swift */; };
+		F2C0F8592EB945D500863A0F /* Locations.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C0F84F2EB945D500863A0F /* Locations.swift */; };
+		F2C0F85B2EB945D500863A0F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8492EB945D500863A0F /* Assets.xcassets */; };
+		F2C0F8672EB946D700863A0F /* 1920 Commons.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F85C2EB946D700863A0F /* 1920 Commons.gpx */; };
+		F2C0F8682EB946D700863A0F /* Accenture.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F85D2EB946D700863A0F /* Accenture.gpx */; };
+		F2C0F8692EB946D700863A0F /* Joes.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8612EB946D700863A0F /* Joes.gpx */; };
+		F2C0F86A2EB946D700863A0F /* KCEH.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8622EB946D700863A0F /* KCEH.gpx */; };
+		F2C0F86B2EB946D700863A0F /* Quaker Kitchen.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8662EB946D700863A0F /* Quaker Kitchen.gpx */; };
+		F2C0F86C2EB946D700863A0F /* Houston.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8602EB946D700863A0F /* Houston.gpx */; };
+		F2C0F86D2EB946D700863A0F /* Falk.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F85E2EB946D700863A0F /* Falk.gpx */; };
+		F2C0F86E2EB946D700863A0F /* Pret.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8652EB946D700863A0F /* Pret.gpx */; };
+		F2C0F86F2EB946D700863A0F /* McClelland.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8642EB946D700863A0F /* McClelland.gpx */; };
+		F2C0F8702EB946D700863A0F /* Hill.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F85F2EB946D700863A0F /* Hill.gpx */; };
+		F2C0F8712EB946D700863A0F /* Lauder.gpx in Resources */ = {isa = PBXBuildFile; fileRef = F2C0F8632EB946D700863A0F /* Lauder.gpx */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F284F63B2EB7DC43005E9C6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F284F6252EB7DC40005E9C6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F284F62C2EB7DC40005E9C6B;
+			remoteInfo = PennDiningHunt;
+		};
+		F284F6452EB7DC43005E9C6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F284F6252EB7DC40005E9C6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F284F62C2EB7DC40005E9C6B;
+			remoteInfo = PennDiningHunt;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F284F62D2EB7DC40005E9C6B /* PennDiningHunt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PennDiningHunt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F284F63A2EB7DC43005E9C6B /* PennDiningHuntTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PennDiningHuntTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F284F6442EB7DC43005E9C6B /* PennDiningHuntUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PennDiningHuntUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2C0F8492EB945D500863A0F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F2C0F84A2EB945D500863A0F /* DiningHall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiningHall.swift; sourceTree = "<group>"; };
+		F2C0F84B2EB945D500863A0F /* DiningHallScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiningHallScreen.swift; sourceTree = "<group>"; };
+		F2C0F84C2EB945D500863A0F /* DiningHallViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiningHallViewModel.swift; sourceTree = "<group>"; };
+		F2C0F84D2EB945D500863A0F /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		F2C0F84E2EB945D500863A0F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F2C0F84F2EB945D500863A0F /* Locations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Locations.swift; sourceTree = "<group>"; };
+		F2C0F8502EB945D500863A0F /* MapHomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapHomeScreen.swift; sourceTree = "<group>"; };
+		F2C0F8512EB945D500863A0F /* PennDiningHuntApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PennDiningHuntApp.swift; sourceTree = "<group>"; };
+		F2C0F85C2EB946D700863A0F /* 1920 Commons.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "1920 Commons.gpx"; sourceTree = "<group>"; };
+		F2C0F85D2EB946D700863A0F /* Accenture.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Accenture.gpx; sourceTree = "<group>"; };
+		F2C0F85E2EB946D700863A0F /* Falk.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Falk.gpx; sourceTree = "<group>"; };
+		F2C0F85F2EB946D700863A0F /* Hill.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Hill.gpx; sourceTree = "<group>"; };
+		F2C0F8602EB946D700863A0F /* Houston.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Houston.gpx; sourceTree = "<group>"; };
+		F2C0F8612EB946D700863A0F /* Joes.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Joes.gpx; sourceTree = "<group>"; };
+		F2C0F8622EB946D700863A0F /* KCEH.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = KCEH.gpx; sourceTree = "<group>"; };
+		F2C0F8632EB946D700863A0F /* Lauder.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Lauder.gpx; sourceTree = "<group>"; };
+		F2C0F8642EB946D700863A0F /* McClelland.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = McClelland.gpx; sourceTree = "<group>"; };
+		F2C0F8652EB946D700863A0F /* Pret.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Pret.gpx; sourceTree = "<group>"; };
+		F2C0F8662EB946D700863A0F /* Quaker Kitchen.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "Quaker Kitchen.gpx"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F284F62A2EB7DC40005E9C6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F284F6372EB7DC43005E9C6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F284F6412EB7DC43005E9C6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F284F6242EB7DC40005E9C6B = {
+			isa = PBXGroup;
+			children = (
+				F2C0F8522EB945D500863A0F /* PennDiningHunt */,
+				F284F62E2EB7DC40005E9C6B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F284F62E2EB7DC40005E9C6B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F284F62D2EB7DC40005E9C6B /* PennDiningHunt.app */,
+				F284F63A2EB7DC43005E9C6B /* PennDiningHuntTests.xctest */,
+				F284F6442EB7DC43005E9C6B /* PennDiningHuntUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F2C0F8522EB945D500863A0F /* PennDiningHunt */ = {
+			isa = PBXGroup;
+			children = (
+				F2C0F85C2EB946D700863A0F /* 1920 Commons.gpx */,
+				F2C0F85D2EB946D700863A0F /* Accenture.gpx */,
+				F2C0F85E2EB946D700863A0F /* Falk.gpx */,
+				F2C0F85F2EB946D700863A0F /* Hill.gpx */,
+				F2C0F8602EB946D700863A0F /* Houston.gpx */,
+				F2C0F8612EB946D700863A0F /* Joes.gpx */,
+				F2C0F8622EB946D700863A0F /* KCEH.gpx */,
+				F2C0F8632EB946D700863A0F /* Lauder.gpx */,
+				F2C0F8642EB946D700863A0F /* McClelland.gpx */,
+				F2C0F8652EB946D700863A0F /* Pret.gpx */,
+				F2C0F8662EB946D700863A0F /* Quaker Kitchen.gpx */,
+				F2C0F8492EB945D500863A0F /* Assets.xcassets */,
+				F2C0F84A2EB945D500863A0F /* DiningHall.swift */,
+				F2C0F84B2EB945D500863A0F /* DiningHallScreen.swift */,
+				F2C0F84C2EB945D500863A0F /* DiningHallViewModel.swift */,
+				F2C0F84D2EB945D500863A0F /* HomeScreen.swift */,
+				F2C0F84E2EB945D500863A0F /* Info.plist */,
+				F2C0F84F2EB945D500863A0F /* Locations.swift */,
+				F2C0F8502EB945D500863A0F /* MapHomeScreen.swift */,
+				F2C0F8512EB945D500863A0F /* PennDiningHuntApp.swift */,
+			);
+			path = PennDiningHunt;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F284F62C2EB7DC40005E9C6B /* PennDiningHunt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F284F64E2EB7DC43005E9C6B /* Build configuration list for PBXNativeTarget "PennDiningHunt" */;
+			buildPhases = (
+				F284F6292EB7DC40005E9C6B /* Sources */,
+				F284F62A2EB7DC40005E9C6B /* Frameworks */,
+				F284F62B2EB7DC40005E9C6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PennDiningHunt;
+			packageProductDependencies = (
+			);
+			productName = PennDiningHunt;
+			productReference = F284F62D2EB7DC40005E9C6B /* PennDiningHunt.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F284F6392EB7DC43005E9C6B /* PennDiningHuntTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F284F6512EB7DC43005E9C6B /* Build configuration list for PBXNativeTarget "PennDiningHuntTests" */;
+			buildPhases = (
+				F284F6362EB7DC43005E9C6B /* Sources */,
+				F284F6372EB7DC43005E9C6B /* Frameworks */,
+				F284F6382EB7DC43005E9C6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F284F63C2EB7DC43005E9C6B /* PBXTargetDependency */,
+			);
+			name = PennDiningHuntTests;
+			packageProductDependencies = (
+			);
+			productName = PennDiningHuntTests;
+			productReference = F284F63A2EB7DC43005E9C6B /* PennDiningHuntTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F284F6432EB7DC43005E9C6B /* PennDiningHuntUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F284F6542EB7DC43005E9C6B /* Build configuration list for PBXNativeTarget "PennDiningHuntUITests" */;
+			buildPhases = (
+				F284F6402EB7DC43005E9C6B /* Sources */,
+				F284F6412EB7DC43005E9C6B /* Frameworks */,
+				F284F6422EB7DC43005E9C6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F284F6462EB7DC43005E9C6B /* PBXTargetDependency */,
+			);
+			name = PennDiningHuntUITests;
+			packageProductDependencies = (
+			);
+			productName = PennDiningHuntUITests;
+			productReference = F284F6442EB7DC43005E9C6B /* PennDiningHuntUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F284F6252EB7DC40005E9C6B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					F284F62C2EB7DC40005E9C6B = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					F284F6392EB7DC43005E9C6B = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = F284F62C2EB7DC40005E9C6B;
+					};
+					F284F6432EB7DC43005E9C6B = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = F284F62C2EB7DC40005E9C6B;
+					};
+				};
+			};
+			buildConfigurationList = F284F6282EB7DC40005E9C6B /* Build configuration list for PBXProject "PennDiningHunt" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F284F6242EB7DC40005E9C6B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F284F62E2EB7DC40005E9C6B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F284F62C2EB7DC40005E9C6B /* PennDiningHunt */,
+				F284F6392EB7DC43005E9C6B /* PennDiningHuntTests */,
+				F284F6432EB7DC43005E9C6B /* PennDiningHuntUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F284F62B2EB7DC40005E9C6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2C0F8672EB946D700863A0F /* 1920 Commons.gpx in Resources */,
+				F2C0F8682EB946D700863A0F /* Accenture.gpx in Resources */,
+				F2C0F8692EB946D700863A0F /* Joes.gpx in Resources */,
+				F2C0F86A2EB946D700863A0F /* KCEH.gpx in Resources */,
+				F2C0F86B2EB946D700863A0F /* Quaker Kitchen.gpx in Resources */,
+				F2C0F86C2EB946D700863A0F /* Houston.gpx in Resources */,
+				F2C0F86D2EB946D700863A0F /* Falk.gpx in Resources */,
+				F2C0F86E2EB946D700863A0F /* Pret.gpx in Resources */,
+				F2C0F86F2EB946D700863A0F /* McClelland.gpx in Resources */,
+				F2C0F8702EB946D700863A0F /* Hill.gpx in Resources */,
+				F2C0F8712EB946D700863A0F /* Lauder.gpx in Resources */,
+				F2C0F85B2EB945D500863A0F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F284F6382EB7DC43005E9C6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F284F6422EB7DC43005E9C6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F284F6292EB7DC40005E9C6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2C0F8532EB945D500863A0F /* PennDiningHuntApp.swift in Sources */,
+				F2C0F8542EB945D500863A0F /* MapHomeScreen.swift in Sources */,
+				F2C0F8552EB945D500863A0F /* DiningHallScreen.swift in Sources */,
+				F2C0F8562EB945D500863A0F /* DiningHall.swift in Sources */,
+				F2C0F8572EB945D500863A0F /* DiningHallViewModel.swift in Sources */,
+				F2C0F8582EB945D500863A0F /* HomeScreen.swift in Sources */,
+				F2C0F8592EB945D500863A0F /* Locations.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F284F6362EB7DC43005E9C6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F284F6402EB7DC43005E9C6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F284F63C2EB7DC43005E9C6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F284F62C2EB7DC40005E9C6B /* PennDiningHunt */;
+			targetProxy = F284F63B2EB7DC43005E9C6B /* PBXContainerItemProxy */;
+		};
+		F284F6462EB7DC43005E9C6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F284F62C2EB7DC40005E9C6B /* PennDiningHunt */;
+			targetProxy = F284F6452EB7DC43005E9C6B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F284F64C2EB7DC43005E9C6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F284F64D2EB7DC43005E9C6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F284F64F2EB7DC43005E9C6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PennDiningHunt/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Your location is used to check proximity to dining halls.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jhfang.PennDiningHunt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F284F6502EB7DC43005E9C6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PennDiningHunt/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Your location is used to check proximity to dining halls.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jhfang.PennDiningHunt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F284F6522EB7DC43005E9C6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jhfang.PennDiningHuntTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PennDiningHunt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PennDiningHunt";
+			};
+			name = Debug;
+		};
+		F284F6532EB7DC43005E9C6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jhfang.PennDiningHuntTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PennDiningHunt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PennDiningHunt";
+			};
+			name = Release;
+		};
+		F284F6552EB7DC43005E9C6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jhfang.PennDiningHuntUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PennDiningHunt;
+			};
+			name = Debug;
+		};
+		F284F6562EB7DC43005E9C6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = jhfang.PennDiningHuntUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PennDiningHunt;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F284F6282EB7DC40005E9C6B /* Build configuration list for PBXProject "PennDiningHunt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F284F64C2EB7DC43005E9C6B /* Debug */,
+				F284F64D2EB7DC43005E9C6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F284F64E2EB7DC43005E9C6B /* Build configuration list for PBXNativeTarget "PennDiningHunt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F284F64F2EB7DC43005E9C6B /* Debug */,
+				F284F6502EB7DC43005E9C6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F284F6512EB7DC43005E9C6B /* Build configuration list for PBXNativeTarget "PennDiningHuntTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F284F6522EB7DC43005E9C6B /* Debug */,
+				F284F6532EB7DC43005E9C6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F284F6542EB7DC43005E9C6B /* Build configuration list for PBXNativeTarget "PennDiningHuntUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F284F6552EB7DC43005E9C6B /* Debug */,
+				F284F6562EB7DC43005E9C6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F284F6252EB7DC40005E9C6B /* Project object */;
+}
